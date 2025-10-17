@@ -1,0 +1,33 @@
+body{
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: rgb(192, 198, 202);
+
+}
+.heading{
+    width: 300px;
+    margin: auto;
+    margin-top: 10px;
+}
+.form{  
+    display: flex;
+    flex-direction: column;
+    width: 500px;
+    margin: auto;
+}
+.container{
+    margin-top: 150px;
+}
+
+.button{
+    margin-top: 20px;
+}
+h2{
+    margin-left: 5px;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
